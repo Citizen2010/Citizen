@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registeration Form</title>
+<body> 
+    <!-- SEMANTIC HTML TAG -->
+     <header>
+        <h1>STUDENT REGISTERATION FORM</h1>
+        <p>Welcome to our registeration page</p>
+     </header>
+     <main>
+        <!-- HTML FORM -->
+         <section>
+            <h2>Registeration Form</h2>
+            <form>
+                <!-- TEXT INPUT -->
+                 <label for="Full Name">Full Name:</label><br>
+                 <input type="text"id="fullname" name="fullname" placeholder="Enter your name"><br><br>
+                 <!-- DROPDOWN LIST -->
+                <label for="department">Select Department:</label><br>
+                <select id="department" name="department">
+                    <option value="">Choose Department</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Cyber Security">Cyber Security</option>
+                    <option value="Software Engineering">Software Engineering</option>
+                </select><br><br>
+                <!-- RADIO BUTTON -->
+                 <p>Select Gender</p>
+                 <input type="radio" id="male" name="gender" value="Male">
+                 <label for="male">Male</label>
+                 <input type="radio" id="female" name="gender" value="Female">
+                 <label for="female">Female</label><br><br> 
+                 <!-- CHECKBOX -->
+                  <p>Select Your Hobbies:</p>
+                  <input type="checkbox" id="football" name="hobby" value="Football">
+                  <label for="football">Football</label>
+                  <input type="checkbox" id="reading" name="hobby" value="Reading">
+                  <label for="reading">Reading</label>
+                  <input type="checkbox" id="music" name="hobby" value="Music">
+                  <label for="music">Music</label><br><br>
+                  <input type="Submit" value="Submit">
+                  <input type="reset" value="Reset">
+              </form>
+         </section>
+     </main>        
+     <footer>
+        <p>Student Registeration Website</p>
+     </footer>
+</body>
+</html>
